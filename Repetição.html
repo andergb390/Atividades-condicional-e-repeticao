@@ -1,0 +1,51 @@
+<html>
+<head>
+    <title>Repetição</title>
+</head>
+<body>
+    <button onclick="user()">User</button>
+    <button onclick="password()">Password</button>
+    <button onclick="entrar()">Login</button>
+
+<input type="text" id="username" placeholder="Username">
+<input type="password" id="password" placeholder="Password">
+
+    <script>
+    function user() {
+        document.getElementById("username").style.display = "Anderson";
+        let username = document.getElementById("username").value;
+        if (username === "Anderson") {
+            alert("Username correto!");
+        } else {
+            alert("Username incorreto. Tente novamente.");
+        }
+    }
+    function password() {
+        document.getElementById("password").style.display = "1234";
+        let password = document.getElementById("password").value;
+        if (password === "1234") {
+            alert("Password correto!");
+        } else {
+            alert("Password incorreto. Tente novamente.");
+        }
+    }
+    function entrar() {
+        let username = document.getElementById("username").value;
+        let password = document.getElementById("password").value;
+        if (username === "Anderson" && password === "1234") {
+            alert("Login realizado com sucesso!");
+        } else {
+            alert("Login ou senha incorretos.");
+        }
+        function bloquearLogin() {
+           let tentativas = 0;
+           if (tentativas >= 3) {
+               alert("Muitas tentativas de login. Tente novamente mais tarde.");
+               let loginButton = document.querySelector("button[onclick='entrar()']");
+               entrarButton.disabled = true;
+            }
+        }
+    }
+    </script>
+</body>
+</html>

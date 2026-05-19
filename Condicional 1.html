@@ -1,0 +1,22 @@
+<html>
+<head>
+    <title>Condicional</title>
+</head>
+<body>
+    <h1>Bonus do salario do funcionario</h1>
+    <p>Digite o numero de tarefas concluidas:</p>
+    <input type="number" id="valor" />
+    <button onclick="verificarTarefas()">Verificar Tarefas</button>
+    <p id="result"></p>
+    <script>
+        function verificarTarefas() {
+            var valor = parseFloat(document.getElementById("valor").value);
+            if (valor >= 5) {
+                document.getElementById("result").innerHTML = "Você ganhou um bônus de 100R$!";
+            } else {
+                document.getElementById("result").innerHTML = "Você não ganhou bônus!";
+            }
+        }
+    </script>
+</body>
+</html>

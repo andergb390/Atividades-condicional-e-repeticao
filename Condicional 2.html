@@ -1,0 +1,26 @@
+<html>
+<head>
+    <title>Condicional</title> 
+</head>
+<body>
+<input type="number" id="salario" placeholder="Salário">
+<input type="number" id="tarefas" placeholder="Tarefas Concluídas">
+<button onclick="calcularBonus()">Calcular Bônus</button>
+<p id="resultado"></p>
+    </script>
+    <script>
+function calcularBonus() {
+    var salario = parseFloat(document.getElementById("salario").value);
+    var tarefas = parseInt(document.getElementById("tarefas").value);
+    var bonus = 0;
+
+    if (tarefas >= 10) {
+        bonus = salario * 0.30;
+        document.getElementById("resultado").innerHTML = "Parabéns vc ganhou um bonus! " + bonus.toFixed(2);
+    } else {
+        document.getElementById("resultado").innerHTML = "Vai fazer mais tarefa rapaiz!.";
+    }
+}
+    </script>
+</body>
+</html>
